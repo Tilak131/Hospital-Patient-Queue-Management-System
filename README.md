@@ -31,3 +31,17 @@ To understand and apply core Data Structures concepts such as pointers, structur
    ```bash
    ./patient_queue
    ```
+
+   ## Screenshots
+   
+   ### Main Menu
+   ![Main Menu](screenshots/main-menu.png)
+   
+   ### Patient Registration
+   ![Patient Registration](screenshots/patient-registration.png)
+   
+   ### View Queue
+   ![View Queue](screenshots/view-queue.png)
+   
+   ### Call Next Patient
+   ![Call Next Patient](screenshots/call-next-patient.png)
